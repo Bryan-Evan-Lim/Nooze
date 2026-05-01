@@ -1,0 +1,55 @@
+name: nooze
+description: "An alarm app that forces you to complete a task before dismissing."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Notifications & alarm scheduling
+  flutter_local_notifications: ^17.2.2
+  timezone: ^0.9.4
+
+  # Audio
+  audioplayers: ^6.1.0
+
+  # Local storage
+  shared_preferences: ^2.2.3
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+
+  # Sensors
+  sensors_plus: ^5.0.1
+
+  # Vibration
+  vibration: ^2.0.1
+
+  # QR / Barcode
+  mobile_scanner: ^5.2.3
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # In-app purchases
+  in_app_purchase: ^3.2.0
+
+  # Ads
+  google_mobile_ads: ^5.1.0
+
+  # Utilities
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sounds/alarm.mp3
